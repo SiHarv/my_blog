@@ -19,7 +19,7 @@ gem "jbuilder"
 
 # Added Gem by me
 gem "devise", "~> 5.0"
-gem "activestorage", "~> 8.1", ">= 8.1.2"
+gem "activestorage", "~> 8.1"
 gem "image_processing", "~> 1.14"
 gem "motor-admin"
 gem "tailwindcss-rails"
